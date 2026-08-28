@@ -34,3 +34,7 @@ build/
 
 ### Local environment variables ###
 .env
+
+### Generated local artifacts ###
+/output/
+/tmp/
